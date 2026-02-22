@@ -1,0 +1,505 @@
+product_key,product_id,product_name,product_number,color,standard_cost,list_price,profit_margin,size,weight,product_line,product_class,style,product_subcategory_id,category_name,sell_start_date,sell_end_date,discontinued_date,is_active,effective_start_date,effective_end_date,is_current
+1,1,Adjustable Race,AR-5381,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+2,2,Bearing Ball,BA-8327,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+3,3,BB Ball Bearing,BE-2349,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+4,4,Headset Ball Bearings,BE-2908,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+5,316,Blade,BL-2036,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+6,317,LL Crankarm,CA-5965,Black,0.0,0.0,,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+7,318,ML Crankarm,CA-6738,Black,0.0,0.0,,,,,M,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+8,319,HL Crankarm,CA-7457,Black,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+9,320,Chainring Bolts,CB-2903,Silver,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+10,321,Chainring Nut,CN-6137,Silver,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+11,322,Chainring,CR-7833,Black,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+12,323,Crown Race,CR-9981,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+13,324,Chain Stays,CS-2812,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+14,325,Decal 1,DC-8732,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+15,326,Decal 2,DC-9824,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+16,327,Down Tube,DT-2377,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+17,328,Mountain End Caps,EC-M092,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+18,329,Road End Caps,EC-R098,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+19,330,Touring End Caps,EC-T209,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+20,331,Fork End,FE-3760,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+21,332,Freewheel,FH-2981,Silver,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+22,341,Flat Washer 1,FW-1000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+23,342,Flat Washer 6,FW-1200,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+24,343,Flat Washer 2,FW-1400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+25,344,Flat Washer 9,FW-3400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+26,345,Flat Washer 4,FW-3800,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+27,346,Flat Washer 3,FW-5160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+28,347,Flat Washer 8,FW-5800,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+29,348,Flat Washer 5,FW-7160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+30,349,Flat Washer 7,FW-9160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+31,350,Fork Crown,FC-3654,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+32,351,Front Derailleur Cage,FC-3982,Silver,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+33,352,Front Derailleur Linkage,FL-2301,Silver,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+34,355,Guide Pulley,GP-0982,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+35,356,LL Grip Tape,GT-0820,,0.0,0.0,,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+36,357,ML Grip Tape,GT-1209,,0.0,0.0,,,,,M,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+37,358,HL Grip Tape,GT-2908,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+38,359,Thin-Jam Hex Nut 9,HJ-1213,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+39,360,Thin-Jam Hex Nut 10,HJ-1220,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+40,361,Thin-Jam Hex Nut 1,HJ-1420,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+41,362,Thin-Jam Hex Nut 2,HJ-1428,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+42,363,Thin-Jam Hex Nut 15,HJ-3410,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+43,364,Thin-Jam Hex Nut 16,HJ-3416,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+44,365,Thin-Jam Hex Nut 5,HJ-3816,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+45,366,Thin-Jam Hex Nut 6,HJ-3824,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+46,367,Thin-Jam Hex Nut 3,HJ-5161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+47,368,Thin-Jam Hex Nut 4,HJ-5162,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+48,369,Thin-Jam Hex Nut 13,HJ-5811,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+49,370,Thin-Jam Hex Nut 14,HJ-5818,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+50,371,Thin-Jam Hex Nut 7,HJ-7161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+51,372,Thin-Jam Hex Nut 8,HJ-7162,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+52,373,Thin-Jam Hex Nut 12,HJ-9080,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+53,374,Thin-Jam Hex Nut 11,HJ-9161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+54,375,Hex Nut 5,HN-1024,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+55,376,Hex Nut 6,HN-1032,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+56,377,Hex Nut 16,HN-1213,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+57,378,Hex Nut 17,HN-1220,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+58,379,Hex Nut 7,HN-1224,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+59,380,Hex Nut 8,HN-1420,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+60,381,Hex Nut 9,HN-1428,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+61,382,Hex Nut 22,HN-3410,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+62,383,Hex Nut 23,HN-3416,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+63,384,Hex Nut 12,HN-3816,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+64,385,Hex Nut 13,HN-3824,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+65,386,Hex Nut 1,HN-4402,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+66,387,Hex Nut 10,HN-5161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+67,388,Hex Nut 11,HN-5162,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+68,389,Hex Nut 2,HN-5400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+69,390,Hex Nut 20,HN-5811,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+70,391,Hex Nut 21,HN-5818,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+71,392,Hex Nut 3,HN-6320,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+72,393,Hex Nut 14,HN-7161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+73,394,Hex Nut 15,HN-7162,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+74,395,Hex Nut 4,HN-8320,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+75,396,Hex Nut 18,HN-9161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+76,397,Hex Nut 19,HN-9168,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+77,398,Handlebar Tube,HT-2981,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+78,399,Head Tube,HT-8019,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+79,400,LL Hub,HU-6280,,0.0,0.0,,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+80,401,HL Hub,HU-8998,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+81,402,Keyed Washer,KW-4091,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+82,403,External Lock Washer 3,LE-1000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+83,404,External Lock Washer 4,LE-1200,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+84,405,External Lock Washer 9,LE-1201,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+85,406,External Lock Washer 5,LE-1400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+86,407,External Lock Washer 7,LE-3800,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+87,408,External Lock Washer 6,LE-5160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+88,409,External Lock Washer 1,LE-6000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+89,410,External Lock Washer 8,LE-7160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+90,411,External Lock Washer 2,LE-8000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+91,412,Internal Lock Washer 3,LI-1000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+92,413,Internal Lock Washer 4,LI-1200,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+93,414,Internal Lock Washer 9,LI-1201,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+94,415,Internal Lock Washer 5,LI-1400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+95,416,Internal Lock Washer 7,LI-3800,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+96,417,Internal Lock Washer 6,LI-5160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+97,418,Internal Lock Washer 10,LI-5800,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+98,419,Internal Lock Washer 1,LI-6000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+99,420,Internal Lock Washer 8,LI-7160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+100,421,Internal Lock Washer 2,LI-8000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+101,422,Thin-Jam Lock Nut 9,LJ-1213,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+102,423,Thin-Jam Lock Nut 10,LJ-1220,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+103,424,Thin-Jam Lock Nut 1,LJ-1420,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+104,425,Thin-Jam Lock Nut 2,LJ-1428,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+105,426,Thin-Jam Lock Nut 15,LJ-3410,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+106,427,Thin-Jam Lock Nut 16,LJ-3416,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+107,428,Thin-Jam Lock Nut 5,LJ-3816,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+108,429,Thin-Jam Lock Nut 6,LJ-3824,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+109,430,Thin-Jam Lock Nut 3,LJ-5161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+110,431,Thin-Jam Lock Nut 4,LJ-5162,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+111,432,Thin-Jam Lock Nut 13,LJ-5811,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+112,433,Thin-Jam Lock Nut 14,LJ-5818,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+113,434,Thin-Jam Lock Nut 7,LJ-7161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+114,435,Thin-Jam Lock Nut 8,LJ-7162,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+115,436,Thin-Jam Lock Nut 12,LJ-9080,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+116,437,Thin-Jam Lock Nut 11,LJ-9161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+117,438,Lock Nut 5,LN-1024,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+118,439,Lock Nut 6,LN-1032,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+119,440,Lock Nut 16,LN-1213,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+120,441,Lock Nut 17,LN-1220,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+121,442,Lock Nut 7,LN-1224,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+122,443,Lock Nut 8,LN-1420,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+123,444,Lock Nut 9,LN-1428,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+124,445,Lock Nut 22,LN-3410,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+125,446,Lock Nut 23,LN-3416,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+126,447,Lock Nut 12,LN-3816,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+127,448,Lock Nut 13,LN-3824,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+128,449,Lock Nut 1,LN-4400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+129,450,Lock Nut 10,LN-5161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+130,451,Lock Nut 11,LN-5162,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+131,452,Lock Nut 2,LN-5400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+132,453,Lock Nut 20,LN-5811,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+133,454,Lock Nut 21,LN-5818,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+134,455,Lock Nut 3,LN-6320,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+135,456,Lock Nut 14,LN-7161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+136,457,Lock Nut 15,LN-7162,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+137,458,Lock Nut 4,LN-8320,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+138,459,Lock Nut 19,LN-9080,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+139,460,Lock Nut 18,LN-9161,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+140,461,Lock Ring,LR-2398,Silver,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+141,462,Lower Head Race,LR-8520,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+142,463,Lock Washer 4,LW-1000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+143,464,Lock Washer 5,LW-1200,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+144,465,Lock Washer 10,LW-1201,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+145,466,Lock Washer 6,LW-1400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+146,467,Lock Washer 13,LW-3400,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+147,468,Lock Washer 8,LW-3800,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+148,469,Lock Washer 1,LW-4000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+149,470,Lock Washer 7,LW-5160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+150,471,Lock Washer 12,LW-5800,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+151,472,Lock Washer 2,LW-6000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+152,473,Lock Washer 9,LW-7160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+153,474,Lock Washer 3,LW-8000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+154,475,Lock Washer 11,LW-9160,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+155,476,Metal Angle,MA-7075,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+156,477,Metal Bar 1,MB-2024,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+157,478,Metal Bar 2,MB-6061,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+158,479,Metal Plate 2,MP-2066,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+159,480,Metal Plate 1,MP-2503,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+160,481,Metal Plate 3,MP-4960,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+161,482,Metal Sheet 2,MS-0253,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+162,483,Metal Sheet 3,MS-1256,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+163,484,Metal Sheet 7,MS-1981,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+164,485,Metal Sheet 4,MS-2259,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+165,486,Metal Sheet 5,MS-2341,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+166,487,Metal Sheet 6,MS-2348,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+167,488,Metal Sheet 1,MS-6061,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+168,489,Metal Tread Plate,MT-1000,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+169,490,LL Nipple,NI-4127,,0.0,0.0,,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+170,491,HL Nipple,NI-9522,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+171,492,Paint - Black,PA-187B,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+172,493,Paint - Red,PA-361R,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+173,494,Paint - Silver,PA-529S,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+174,495,Paint - Blue,PA-632U,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+175,496,Paint - Yellow,PA-823Y,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+176,497,Pinch Bolt,PB-6109,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+177,504,Cup-Shaped Race,RA-2345,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+178,505,Cone-Shaped Race,RA-7490,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+179,506,Reflector,RF-9198,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+180,507,LL Mountain Rim,RM-M464,,0.0,0.0,,,435.0,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+181,508,ML Mountain Rim,RM-M692,,0.0,0.0,,,450.0,,M,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+182,509,HL Mountain Rim,RM-M823,,0.0,0.0,,,400.0,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+183,510,LL Road Rim,RM-R436,,0.0,0.0,,,445.0,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+184,511,ML Road Rim,RM-R600,,0.0,0.0,,,450.0,,M,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+185,512,HL Road Rim,RM-R800,,0.0,0.0,,,400.0,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+186,513,Touring Rim,RM-T801,,0.0,0.0,,,460.0,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+187,514,LL Mountain Seat Assembly,SA-M198,,98.77,133.34,0.2593,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+188,515,ML Mountain Seat Assembly,SA-M237,,108.99,147.14,0.2593,,,,M,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+189,516,HL Mountain Seat Assembly,SA-M687,,145.87,196.92,0.2592,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+190,517,LL Road Seat Assembly,SA-R127,,98.77,133.34,0.2593,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+191,518,ML Road Seat Assembly,SA-R430,,108.99,147.14,0.2593,,,,M,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+192,519,HL Road Seat Assembly,SA-R522,,145.87,196.92,0.2592,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+193,520,LL Touring Seat Assembly,SA-T467,,98.77,133.34,0.2593,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+194,521,ML Touring Seat Assembly,SA-T612,,108.99,147.14,0.2593,,,,M,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+195,522,HL Touring Seat Assembly,SA-T872,,145.87,196.92,0.2592,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+196,523,LL Spindle/Axle,SD-2342,,0.0,0.0,,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+197,524,HL Spindle/Axle,SD-9872,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+198,525,LL Shell,SH-4562,,0.0,0.0,,,,,L,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+199,526,HL Shell,SH-9312,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+200,527,Spokes,SK-9283,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+201,528,Seat Lug,SL-0931,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+202,529,Stem,SM-9087,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+203,530,Seat Post,SP-2981,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+204,531,Steerer,SR-2098,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+205,532,Seat Stays,SS-2985,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+206,533,Seat Tube,ST-9828,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+207,534,Top Tube,TO-2301,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+208,535,Tension Pulley,TP-0923,,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+209,679,Rear Derailleur Cage,RC-0291,Silver,0.0,0.0,,,,,,,,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+210,680,"HL Road Frame - Black, 58",FR-R92B-58,Black,1059.31,1431.5,0.26,58,2.24,R,H,U,14,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+211,706,"HL Road Frame - Red, 58",FR-R92R-58,Red,1059.31,1431.5,0.26,58,2.24,R,H,U,14,Uncategorized,2008-04-30,,,true,2026-02-22T14:55:57.645Z,,true
+212,707,"Sport-100 Helmet, Red",HL-U509-R,Red,13.0863,34.99,0.626,,,S,,,31,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+213,708,"Sport-100 Helmet, Black",HL-U509,Black,13.0863,34.99,0.626,,,S,,,31,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+214,709,"Mountain Bike Socks, M",SO-B909-M,White,3.3963,9.5,0.6425,M,,M,,U,23,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+215,710,"Mountain Bike Socks, L",SO-B909-L,White,3.3963,9.5,0.6425,L,,M,,U,23,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+216,711,"Sport-100 Helmet, Blue",HL-U509-B,Blue,13.0863,34.99,0.626,,,S,,,31,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+217,712,AWC Logo Cap,CA-1098,Multi,6.9223,8.99,0.23,,,S,,U,19,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+218,713,"Long-Sleeve Logo Jersey, S",LJ-0192-S,Multi,38.4923,49.99,0.23,S,,S,,U,21,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+219,714,"Long-Sleeve Logo Jersey, M",LJ-0192-M,Multi,38.4923,49.99,0.23,M,,S,,U,21,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+220,715,"Long-Sleeve Logo Jersey, L",LJ-0192-L,Multi,38.4923,49.99,0.23,L,,S,,U,21,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+221,716,"Long-Sleeve Logo Jersey, XL",LJ-0192-X,Multi,38.4923,49.99,0.23,XL,,S,,U,21,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+222,717,"HL Road Frame - Red, 62",FR-R92R-62,Red,868.6342,1431.5,0.3932,62,2.3,R,H,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+223,718,"HL Road Frame - Red, 44",FR-R92R-44,Red,868.6342,1431.5,0.3932,44,2.12,R,H,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+224,719,"HL Road Frame - Red, 48",FR-R92R-48,Red,868.6342,1431.5,0.3932,48,2.16,R,H,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+225,720,"HL Road Frame - Red, 52",FR-R92R-52,Red,868.6342,1431.5,0.3932,52,2.2,R,H,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+226,721,"HL Road Frame - Red, 56",FR-R92R-56,Red,868.6342,1431.5,0.3932,56,2.24,R,H,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+227,722,"LL Road Frame - Black, 58",FR-R38B-58,Black,204.6251,337.22,0.3932,58,2.46,R,L,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+228,723,"LL Road Frame - Black, 60",FR-R38B-60,Black,204.6251,337.22,0.3932,60,2.48,R,L,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+229,724,"LL Road Frame - Black, 62",FR-R38B-62,Black,204.6251,337.22,0.3932,62,2.5,R,L,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+230,725,"LL Road Frame - Red, 44",FR-R38R-44,Red,187.1571,337.22,0.445,44,2.32,R,L,U,14,Uncategorized,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+231,726,"LL Road Frame - Red, 48",FR-R38R-48,Red,187.1571,337.22,0.445,48,2.36,R,L,U,14,Uncategorized,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+232,727,"LL Road Frame - Red, 52",FR-R38R-52,Red,187.1571,337.22,0.445,52,2.4,R,L,U,14,Uncategorized,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+233,728,"LL Road Frame - Red, 58",FR-R38R-58,Red,187.1571,337.22,0.445,58,2.46,R,L,U,14,Uncategorized,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+234,729,"LL Road Frame - Red, 60",FR-R38R-60,Red,187.1571,337.22,0.445,60,2.48,R,L,U,14,Uncategorized,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+235,730,"LL Road Frame - Red, 62",FR-R38R-62,Red,187.1571,337.22,0.445,62,2.5,R,L,U,14,Uncategorized,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+236,731,"ML Road Frame - Red, 44",FR-R72R-44,Red,352.1394,594.83,0.408,44,2.22,R,M,U,14,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+237,732,"ML Road Frame - Red, 48",FR-R72R-48,Red,352.1394,594.83,0.408,48,2.26,R,M,U,14,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+238,733,"ML Road Frame - Red, 52",FR-R72R-52,Red,352.1394,594.83,0.408,52,2.3,R,M,U,14,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+239,734,"ML Road Frame - Red, 58",FR-R72R-58,Red,352.1394,594.83,0.408,58,2.36,R,M,U,14,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+240,735,"ML Road Frame - Red, 60",FR-R72R-60,Red,352.1394,594.83,0.408,60,2.38,R,M,U,14,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+241,736,"LL Road Frame - Black, 44",FR-R38B-44,Black,204.6251,337.22,0.3932,44,2.32,R,L,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+242,737,"LL Road Frame - Black, 48",FR-R38B-48,Black,204.6251,337.22,0.3932,48,2.36,R,L,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+243,738,"LL Road Frame - Black, 52",FR-R38B-52,Black,204.6251,337.22,0.3932,52,2.4,R,L,U,14,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+244,739,"HL Mountain Frame - Silver, 42",FR-M94S-42,Silver,747.2002,1364.5,0.4524,42,2.72,M,H,U,12,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+245,740,"HL Mountain Frame - Silver, 44",FR-M94S-44,Silver,706.811,1364.5,0.482,44,2.76,M,H,U,12,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+246,741,"HL Mountain Frame - Silver, 48",FR-M94S-52,Silver,706.811,1364.5,0.482,48,2.8,M,H,U,12,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+247,742,"HL Mountain Frame - Silver, 46",FR-M94S-46,Silver,747.2002,1364.5,0.4524,46,2.84,M,H,U,12,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+248,743,"HL Mountain Frame - Black, 42",FR-M94B-42,Black,739.041,1349.6,0.4524,42,2.72,M,H,U,12,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+249,744,"HL Mountain Frame - Black, 44",FR-M94B-44,Black,699.0928,1349.6,0.482,44,2.76,M,H,U,12,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+250,745,"HL Mountain Frame - Black, 48",FR-M94B-48,Black,699.0928,1349.6,0.482,48,2.8,M,H,U,12,Uncategorized,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+251,746,"HL Mountain Frame - Black, 46",FR-M94B-46,Black,739.041,1349.6,0.4524,46,2.84,M,H,U,12,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+252,747,"HL Mountain Frame - Black, 38",FR-M94B-38,Black,739.041,1349.6,0.4524,38,2.68,M,H,U,12,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+253,748,"HL Mountain Frame - Silver, 38",FR-M94S-38,Silver,747.2002,1364.5,0.4524,38,2.68,M,H,U,12,Uncategorized,2011-05-31,,,true,2026-02-22T14:55:57.645Z,,true
+254,749,"Road-150 Red, 62",BK-R93R-62,Red,2171.2942,3578.27,0.3932,62,15.0,R,H,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+255,750,"Road-150 Red, 44",BK-R93R-44,Red,2171.2942,3578.27,0.3932,44,13.77,R,H,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+256,751,"Road-150 Red, 48",BK-R93R-48,Red,2171.2942,3578.27,0.3932,48,14.13,R,H,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+257,752,"Road-150 Red, 52",BK-R93R-52,Red,2171.2942,3578.27,0.3932,52,14.42,R,H,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+258,753,"Road-150 Red, 56",BK-R93R-56,Red,2171.2942,3578.27,0.3932,56,14.68,R,H,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+259,754,"Road-450 Red, 58",BK-R68R-58,Red,884.7083,1457.99,0.3932,58,17.79,R,M,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+260,755,"Road-450 Red, 60",BK-R68R-60,Red,884.7083,1457.99,0.3932,60,17.9,R,M,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+261,756,"Road-450 Red, 44",BK-R68R-44,Red,884.7083,1457.99,0.3932,44,16.77,R,M,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+262,757,"Road-450 Red, 48",BK-R68R-48,Red,884.7083,1457.99,0.3932,48,17.13,R,M,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+263,758,"Road-450 Red, 52",BK-R68R-52,Red,884.7083,1457.99,0.3932,52,17.42,R,M,U,2,Components,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+264,759,"Road-650 Red, 58",BK-R50R-58,Red,486.7066,782.99,0.3784,58,19.79,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+265,760,"Road-650 Red, 60",BK-R50R-60,Red,486.7066,782.99,0.3784,60,19.9,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+266,761,"Road-650 Red, 62",BK-R50R-62,Red,486.7066,782.99,0.3784,62,20.0,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+267,762,"Road-650 Red, 44",BK-R50R-44,Red,486.7066,782.99,0.3784,44,18.77,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+268,763,"Road-650 Red, 48",BK-R50R-48,Red,486.7066,782.99,0.3784,48,19.13,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+269,764,"Road-650 Red, 52",BK-R50R-52,Red,486.7066,782.99,0.3784,52,19.42,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+270,765,"Road-650 Black, 58",BK-R50B-58,Black,486.7066,782.99,0.3784,58,19.79,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+271,766,"Road-650 Black, 60",BK-R50B-60,Black,486.7066,782.99,0.3784,60,19.9,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+272,767,"Road-650 Black, 62",BK-R50B-62,Black,486.7066,782.99,0.3784,62,20.0,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+273,768,"Road-650 Black, 44",BK-R50B-44,Black,486.7066,782.99,0.3784,44,18.77,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+274,769,"Road-650 Black, 48",BK-R50B-48,Black,486.7066,782.99,0.3784,48,19.13,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+275,770,"Road-650 Black, 52",BK-R50B-52,Black,486.7066,782.99,0.3784,52,19.42,R,L,U,2,Components,2011-05-31,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+276,771,"Mountain-100 Silver, 38",BK-M82S-38,Silver,1912.1544,3399.99,0.4376,38,20.35,M,H,U,1,Bikes,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+277,772,"Mountain-100 Silver, 42",BK-M82S-42,Silver,1912.1544,3399.99,0.4376,42,20.77,M,H,U,1,Bikes,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+278,773,"Mountain-100 Silver, 44",BK-M82S-44,Silver,1912.1544,3399.99,0.4376,44,21.13,M,H,U,1,Bikes,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+279,774,"Mountain-100 Silver, 48",BK-M82S-48,Silver,1912.1544,3399.99,0.4376,48,21.42,M,H,U,1,Bikes,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+280,775,"Mountain-100 Black, 38",BK-M82B-38,Black,1898.0944,3374.99,0.4376,38,20.35,M,H,U,1,Bikes,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+281,776,"Mountain-100 Black, 42",BK-M82B-42,Black,1898.0944,3374.99,0.4376,42,20.77,M,H,U,1,Bikes,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+282,777,"Mountain-100 Black, 44",BK-M82B-44,Black,1898.0944,3374.99,0.4376,44,21.13,M,H,U,1,Bikes,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+283,778,"Mountain-100 Black, 48",BK-M82B-48,Black,1898.0944,3374.99,0.4376,48,21.42,M,H,U,1,Bikes,2011-05-31,2012-05-29,,false,2026-02-22T14:55:57.645Z,,true
+284,779,"Mountain-200 Silver, 38",BK-M68S-38,Silver,1265.6195,2319.99,0.4545,38,23.35,M,H,U,1,Bikes,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+285,780,"Mountain-200 Silver, 42",BK-M68S-42,Silver,1265.6195,2319.99,0.4545,42,23.77,M,H,U,1,Bikes,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+286,781,"Mountain-200 Silver, 46",BK-M68S-46,Silver,1265.6195,2319.99,0.4545,46,24.13,M,H,U,1,Bikes,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+287,782,"Mountain-200 Black, 38",BK-M68B-38,Black,1251.9813,2294.99,0.4545,38,23.35,M,H,U,1,Bikes,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+288,783,"Mountain-200 Black, 42",BK-M68B-42,Black,1251.9813,2294.99,0.4545,42,23.77,M,H,U,1,Bikes,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+289,784,"Mountain-200 Black, 46",BK-M68B-46,Black,1251.9813,2294.99,0.4545,46,24.13,M,H,U,1,Bikes,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+290,785,"Mountain-300 Black, 38",BK-M47B-38,Black,598.4354,1079.99,0.4459,38,25.35,M,M,U,1,Bikes,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+291,786,"Mountain-300 Black, 40",BK-M47B-40,Black,598.4354,1079.99,0.4459,40,25.77,M,M,U,1,Bikes,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+292,787,"Mountain-300 Black, 44",BK-M47B-44,Black,598.4354,1079.99,0.4459,44,26.13,M,M,U,1,Bikes,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+293,788,"Mountain-300 Black, 48",BK-M47B-48,Black,598.4354,1079.99,0.4459,48,26.42,M,M,U,1,Bikes,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+294,789,"Road-250 Red, 44",BK-R89R-44,Red,1518.7864,2443.35,0.3784,44,14.77,R,H,U,2,Components,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+295,790,"Road-250 Red, 48",BK-R89R-48,Red,1518.7864,2443.35,0.3784,48,15.13,R,H,U,2,Components,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+296,791,"Road-250 Red, 52",BK-R89R-52,Red,1518.7864,2443.35,0.3784,52,15.42,R,H,U,2,Components,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+297,792,"Road-250 Red, 58",BK-R89R-58,Red,1554.9479,2443.35,0.3636,58,15.79,R,H,U,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+298,793,"Road-250 Black, 44",BK-R89B-44,Black,1554.9479,2443.35,0.3636,44,14.77,R,H,U,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+299,794,"Road-250 Black, 48",BK-R89B-48,Black,1554.9479,2443.35,0.3636,48,15.13,R,H,U,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+300,795,"Road-250 Black, 52",BK-R89B-52,Black,1554.9479,2443.35,0.3636,52,15.42,R,H,U,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+301,796,"Road-250 Black, 58",BK-R89B-58,Black,1554.9479,2443.35,0.3636,58,15.68,R,H,U,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+302,797,"Road-550-W Yellow, 38",BK-R64Y-38,Yellow,713.0798,1120.49,0.3636,38,17.35,R,M,W,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+303,798,"Road-550-W Yellow, 40",BK-R64Y-40,Yellow,713.0798,1120.49,0.3636,40,17.77,R,M,W,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+304,799,"Road-550-W Yellow, 42",BK-R64Y-42,Yellow,713.0798,1120.49,0.3636,42,18.13,R,M,W,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+305,800,"Road-550-W Yellow, 44",BK-R64Y-44,Yellow,713.0798,1120.49,0.3636,44,18.42,R,M,W,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+306,801,"Road-550-W Yellow, 48",BK-R64Y-48,Yellow,713.0798,1120.49,0.3636,48,18.68,R,M,W,2,Components,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+307,802,LL Fork,FK-1639,,65.8097,148.22,0.556,,,,L,,10,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+308,803,ML Fork,FK-5136,,77.9176,175.49,0.556,,,,M,,10,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+309,804,HL Fork,FK-9939,,101.8936,229.49,0.556,,,,H,,10,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+310,805,LL Headset,HS-0296,,15.1848,34.2,0.556,,,,L,,11,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+311,806,ML Headset,HS-2451,,45.4168,102.29,0.556,,,,M,,11,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+312,807,HL Headset,HS-3479,,55.3801,124.73,0.556,,,,H,,11,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+313,808,LL Mountain Handlebars,HB-M243,,19.7758,44.54,0.556,,,M,L,,4,Accessories,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+314,809,ML Mountain Handlebars,HB-M763,,27.4925,61.92,0.556,,,M,M,,4,Accessories,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+315,810,HL Mountain Handlebars,HB-M918,,53.3999,120.27,0.556,,,M,H,,4,Accessories,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+316,811,LL Road Handlebars,HB-R504,,19.7758,44.54,0.556,,,R,L,,4,Accessories,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+317,812,ML Road Handlebars,HB-R720,,27.4925,61.92,0.556,,,R,M,,4,Accessories,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+318,813,HL Road Handlebars,HB-R956,,53.3999,120.27,0.556,,,R,H,,4,Accessories,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+319,814,"ML Mountain Frame - Black, 38",FR-M63B-38,Black,185.8193,348.76,0.4672,38,2.73,M,M,U,12,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+320,815,LL Mountain Front Wheel,FW-M423,Black,26.9708,60.745,0.556,,,M,L,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+321,816,ML Mountain Front Wheel,FW-M762,Black,92.8071,209.025,0.556,,,M,M,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+322,817,HL Mountain Front Wheel,FW-M928,Black,133.2955,300.215,0.556,,,M,H,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+323,818,LL Road Front Wheel,FW-R623,Black,37.9909,85.565,0.556,,900.0,R,L,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+324,819,ML Road Front Wheel,FW-R762,Black,110.2829,248.385,0.556,,850.0,R,M,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+325,820,HL Road Front Wheel,FW-R820,Black,146.5466,330.06,0.556,,650.0,R,H,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+326,821,Touring Front Wheel,FW-T905,Black,96.7964,218.01,0.556,,,T,,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+327,822,"ML Road Frame-W - Yellow, 38",FR-R72Y-38,Yellow,360.9428,594.83,0.3932,38,2.18,R,M,W,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+328,823,LL Mountain Rear Wheel,RW-M423,Black,38.9588,87.745,0.556,,,M,L,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+329,824,ML Mountain Rear Wheel,RW-M762,Black,104.7951,236.025,0.556,,,M,M,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+330,825,HL Mountain Rear Wheel,RW-M928,Black,145.2835,327.215,0.556,,,M,H,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+331,826,LL Road Rear Wheel,RW-R623,Black,49.9789,112.565,0.556,,1050.0,R,L,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+332,827,ML Road Rear Wheel,RW-R762,Black,122.2709,275.385,0.556,,1000.0,R,M,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+333,828,HL Road Rear Wheel,RW-R820,Black,158.5346,357.06,0.556,,890.0,R,H,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+334,829,Touring Rear Wheel,RW-T905,Black,108.7844,245.01,0.556,,,T,,,17,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+335,830,"ML Mountain Frame - Black, 40",FR-M63B-40,Black,185.8193,348.76,0.4672,40,2.77,M,M,U,12,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+336,831,"ML Mountain Frame - Black, 44",FR-M63B-44,Black,185.8193,348.76,0.4672,44,2.81,M,M,U,12,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+337,832,"ML Mountain Frame - Black, 48",FR-M63B-48,Black,185.8193,348.76,0.4672,48,2.85,M,M,U,12,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+338,833,"ML Road Frame-W - Yellow, 40",FR-R72Y-40,Yellow,360.9428,594.83,0.3932,40,2.22,R,M,W,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+339,834,"ML Road Frame-W - Yellow, 42",FR-R72Y-42,Yellow,360.9428,594.83,0.3932,42,2.26,R,M,W,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+340,835,"ML Road Frame-W - Yellow, 44",FR-R72Y-44,Yellow,360.9428,594.83,0.3932,44,2.3,R,M,W,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+341,836,"ML Road Frame-W - Yellow, 48",FR-R72Y-48,Yellow,360.9428,594.83,0.3932,48,2.34,R,M,W,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+342,837,"HL Road Frame - Black, 62",FR-R92B-62,Black,868.6342,1431.5,0.3932,62,2.3,R,H,U,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+343,838,"HL Road Frame - Black, 44",FR-R92B-44,Black,868.6342,1431.5,0.3932,44,2.12,R,H,U,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+344,839,"HL Road Frame - Black, 48",FR-R92B-48,Black,868.6342,1431.5,0.3932,48,2.16,R,H,U,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+345,840,"HL Road Frame - Black, 52",FR-R92B-52,Black,868.6342,1431.5,0.3932,52,2.2,R,H,U,14,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+346,841,"Men's Sports Shorts, S",SH-M897-S,Black,24.7459,59.99,0.5875,S,,S,,M,22,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+347,842,"Touring-Panniers, Large",PA-T100,Grey,51.5625,125.0,0.5875,,,T,,,35,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+348,843,Cable Lock,LO-C100,,10.3125,25.0,0.5875,,,S,,,34,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+349,844,Minipump,PU-0452,,8.2459,19.99,0.5875,,,S,,,36,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+350,845,Mountain Pump,PU-M044,,10.3084,24.99,0.5875,,,M,,,36,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+351,846,Taillights - Battery-Powered,LT-T990,,5.7709,13.99,0.5875,,,R,,,33,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+352,847,Headlights - Dual-Beam,LT-H902,,14.4334,34.99,0.5875,,,R,,,33,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+353,848,Headlights - Weatherproof,LT-H903,,18.5584,44.99,0.5875,,,R,,,33,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+354,849,"Men's Sports Shorts, M",SH-M897-M,Black,24.7459,59.99,0.5875,M,,S,,M,22,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+355,850,"Men's Sports Shorts, L",SH-M897-L,Black,24.7459,59.99,0.5875,L,,S,,M,22,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+356,851,"Men's Sports Shorts, XL",SH-M897-X,Black,24.7459,59.99,0.5875,XL,,S,,M,22,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+357,852,"Women's Tights, S",TG-W091-S,Black,30.9334,74.99,0.5875,S,,S,,W,24,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+358,853,"Women's Tights, M",TG-W091-M,Black,30.9334,74.99,0.5875,M,,S,,W,24,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+359,854,"Women's Tights, L",TG-W091-L,Black,30.9334,74.99,0.5875,L,,S,,W,24,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+360,855,"Men's Bib-Shorts, S",SB-M891-S,Multi,37.1209,89.99,0.5875,S,,S,,M,18,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+361,856,"Men's Bib-Shorts, M",SB-M891-M,Multi,37.1209,89.99,0.5875,M,,S,,M,18,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+362,857,"Men's Bib-Shorts, L",SB-M891-L,Multi,37.1209,89.99,0.5875,L,,S,,M,18,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+363,858,"Half-Finger Gloves, S",GL-H102-S,Black,9.1593,24.49,0.626,S,,S,,U,20,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+364,859,"Half-Finger Gloves, M",GL-H102-M,Black,9.1593,24.49,0.626,M,,S,,U,20,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+365,860,"Half-Finger Gloves, L",GL-H102-L,Black,9.1593,24.49,0.626,L,,S,,U,20,Uncategorized,2012-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+366,861,"Full-Finger Gloves, S",GL-F110-S,Black,15.6709,37.99,0.5875,S,,M,,U,20,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+367,862,"Full-Finger Gloves, M",GL-F110-M,Black,15.6709,37.99,0.5875,M,,M,,U,20,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+368,863,"Full-Finger Gloves, L",GL-F110-L,Black,15.6709,37.99,0.5875,L,,M,,U,20,Uncategorized,2012-05-30,2013-05-29,,false,2026-02-22T14:55:57.645Z,,true
+369,864,"Classic Vest, S",VE-C304-S,Blue,23.749,63.5,0.626,S,,S,,U,25,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+370,865,"Classic Vest, M",VE-C304-M,Blue,23.749,63.5,0.626,M,,S,,U,25,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+371,866,"Classic Vest, L",VE-C304-L,Blue,23.749,63.5,0.626,L,,S,,U,25,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+372,867,"Women's Mountain Shorts, S",SH-W890-S,Black,26.1763,69.99,0.626,S,,M,,W,22,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+373,868,"Women's Mountain Shorts, M",SH-W890-M,Black,26.1763,69.99,0.626,M,,M,,W,22,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+374,869,"Women's Mountain Shorts, L",SH-W890-L,Black,26.1763,69.99,0.626,L,,M,,W,22,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+375,870,Water Bottle - 30 oz.,WB-H098,,1.8663,4.99,0.626,,,S,,,28,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+376,871,Mountain Bottle Cage,BC-M005,,3.7363,9.99,0.626,,,M,,,28,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+377,872,Road Bottle Cage,BC-R205,,3.3623,8.99,0.626,,,R,,,28,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+378,873,Patch Kit/8 Patches,PK-7098,,0.8565,2.29,0.626,,,S,,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+379,874,"Racing Socks, M",SO-R809-M,White,3.3623,8.99,0.626,M,,R,,U,23,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+380,875,"Racing Socks, L",SO-R809-L,White,3.3623,8.99,0.626,L,,R,,U,23,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+381,876,Hitch Rack - 4-Bike,RA-H123,,44.88,120.0,0.626,,,S,,,26,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+382,877,Bike Wash - Dissolver,CL-9009,,2.9733,7.95,0.626,,,S,,,29,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+383,878,Fender Set - Mountain,FE-6654,,8.2205,21.98,0.626,,,M,,,30,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+384,879,All-Purpose Bike Stand,ST-1401,,59.466,159.0,0.626,,,M,,,27,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+385,880,Hydration Pack - 70 oz.,HY-1023-70,Silver,20.5663,54.99,0.626,70,,S,,,32,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+386,881,"Short-Sleeve Classic Jersey, S",SJ-0194-S,Yellow,41.5723,53.99,0.23,S,,S,,U,21,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+387,882,"Short-Sleeve Classic Jersey, M",SJ-0194-M,Yellow,41.5723,53.99,0.23,M,,S,,U,21,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+388,883,"Short-Sleeve Classic Jersey, L",SJ-0194-L,Yellow,41.5723,53.99,0.23,L,,S,,U,21,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+389,884,"Short-Sleeve Classic Jersey, XL",SJ-0194-X,Yellow,41.5723,53.99,0.23,XL,,S,,U,21,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+390,885,"HL Touring Frame - Yellow, 60",FR-T98Y-60,Yellow,601.7437,1003.91,0.4006,60,3.08,T,H,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+391,886,"LL Touring Frame - Yellow, 62",FR-T67Y-62,Yellow,199.8519,333.42,0.4006,62,3.2,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+392,887,"HL Touring Frame - Yellow, 46",FR-T98Y-46,Yellow,601.7437,1003.91,0.4006,46,2.96,T,H,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+393,888,"HL Touring Frame - Yellow, 50",FR-T98Y-50,Yellow,601.7437,1003.91,0.4006,50,3.0,T,H,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+394,889,"HL Touring Frame - Yellow, 54",FR-T98Y-54,Yellow,601.7437,1003.91,0.4006,54,3.04,T,H,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+395,890,"HL Touring Frame - Blue, 46",FR-T98U-46,Blue,601.7437,1003.91,0.4006,46,2.96,T,H,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+396,891,"HL Touring Frame - Blue, 50",FR-T98U-50,Blue,601.7437,1003.91,0.4006,50,3.0,T,H,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+397,892,"HL Touring Frame - Blue, 54",FR-T98U-54,Blue,601.7437,1003.91,0.4006,54,3.04,T,H,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+398,893,"HL Touring Frame - Blue, 60",FR-T98U-60,Blue,601.7437,1003.91,0.4006,60,3.08,T,H,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+399,894,Rear Derailleur,RD-2308,Silver,53.9282,121.46,0.556,,215.0,,,,9,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+400,895,"LL Touring Frame - Blue, 50",FR-T67U-50,Blue,199.8519,333.42,0.4006,50,3.1,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+401,896,"LL Touring Frame - Blue, 54",FR-T67U-54,Blue,199.8519,333.42,0.4006,54,3.14,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+402,897,"LL Touring Frame - Blue, 58",FR-T67U-58,Blue,199.8519,333.42,0.4006,58,3.16,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+403,898,"LL Touring Frame - Blue, 62",FR-T67U-62,Blue,199.8519,333.42,0.4006,62,3.2,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+404,899,"LL Touring Frame - Yellow, 44",FR-T67Y-44,Yellow,199.8519,333.42,0.4006,44,3.02,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+405,900,"LL Touring Frame - Yellow, 50",FR-T67Y-50,Yellow,199.8519,333.42,0.4006,50,3.1,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+406,901,"LL Touring Frame - Yellow, 54",FR-T67Y-54,Yellow,199.8519,333.42,0.4006,54,3.14,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+407,902,"LL Touring Frame - Yellow, 58",FR-T67Y-58,Yellow,199.8519,333.42,0.4006,58,3.16,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+408,903,"LL Touring Frame - Blue, 44",FR-T67U-44,Blue,199.8519,333.42,0.4006,44,3.02,T,L,U,16,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+409,904,"ML Mountain Frame-W - Silver, 40",FR-M63S-40,Silver,199.3757,364.09,0.4524,40,2.77,M,M,W,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+410,905,"ML Mountain Frame-W - Silver, 42",FR-M63S-42,Silver,199.3757,364.09,0.4524,42,2.81,M,M,W,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+411,906,"ML Mountain Frame-W - Silver, 46",FR-M63S-46,Silver,199.3757,364.09,0.4524,46,2.85,M,M,W,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+412,907,Rear Brakes,RB-9231,Silver,47.286,106.5,0.556,,317.0,,,,6,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+413,908,LL Mountain Seat/Saddle,SE-M236,,12.0413,27.12,0.556,,,M,L,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+414,909,ML Mountain Seat/Saddle,SE-M798,,17.3782,39.14,0.556,,,M,M,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+415,910,HL Mountain Seat/Saddle,SE-M940,,23.3722,52.64,0.556,,,M,H,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+416,911,LL Road Seat/Saddle,SE-R581,,12.0413,27.12,0.556,,,R,L,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+417,912,ML Road Seat/Saddle,SE-R908,,17.3782,39.14,0.556,,,T,M,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+418,913,HL Road Seat/Saddle,SE-R995,,23.3722,52.64,0.556,,,R,H,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+419,914,LL Touring Seat/Saddle,SE-T312,,12.0413,27.12,0.556,,,T,L,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+420,915,ML Touring Seat/Saddle,SE-T762,,17.3782,39.14,0.556,,,T,M,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+421,916,HL Touring Seat/Saddle,SE-T924,,23.3722,52.64,0.556,,,T,H,,15,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+422,917,"LL Mountain Frame - Silver, 42",FR-M21S-42,Silver,144.5938,264.05,0.4524,42,2.92,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+423,918,"LL Mountain Frame - Silver, 44",FR-M21S-44,Silver,144.5938,264.05,0.4524,44,2.96,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+424,919,"LL Mountain Frame - Silver, 48",FR-M21S-48,Silver,144.5938,264.05,0.4524,48,3.0,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+425,920,"LL Mountain Frame - Silver, 52",FR-M21S-52,Silver,144.5938,264.05,0.4524,52,3.04,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+426,921,Mountain Tire Tube,TT-M928,,1.8663,4.99,0.626,,,M,,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+427,922,Road Tire Tube,TT-R982,,1.4923,3.99,0.626,,,R,,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+428,923,Touring Tire Tube,TT-T092,,1.8663,4.99,0.626,,,T,,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+429,924,"LL Mountain Frame - Black, 42",FR-M21B-42,Black,136.785,249.79,0.4524,42,2.92,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+430,925,"LL Mountain Frame - Black, 44",FR-M21B-44,Black,136.785,249.79,0.4524,44,2.96,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+431,926,"LL Mountain Frame - Black, 48",FR-M21B-48,Black,136.785,249.79,0.4524,48,3.0,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+432,927,"LL Mountain Frame - Black, 52",FR-M21B-52,Black,136.785,249.79,0.4524,52,3.04,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+433,928,LL Mountain Tire,TI-M267,,9.3463,24.99,0.626,,,M,L,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+434,929,ML Mountain Tire,TI-M602,,11.2163,29.99,0.626,,,M,M,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+435,930,HL Mountain Tire,TI-M823,,13.09,35.0,0.626,,,M,H,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+436,931,LL Road Tire,TI-R092,,8.0373,21.49,0.626,,,R,L,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+437,932,ML Road Tire,TI-R628,,9.3463,24.99,0.626,,,R,M,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+438,933,HL Road Tire,TI-R982,,12.1924,32.6,0.626,,,R,H,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+439,934,Touring Tire,TI-T723,,10.8423,28.99,0.626,,,T,,,37,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+440,935,LL Mountain Pedal,PD-M282,Silver/black,17.9776,40.49,0.556,,218.0,M,L,,13,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+441,936,ML Mountain Pedal,PD-M340,Silver/black,27.568,62.09,0.556,,215.0,M,M,,13,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+442,937,HL Mountain Pedal,PD-M562,Silver/black,35.9596,80.99,0.556,,185.0,M,H,,13,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+443,938,LL Road Pedal,PD-R347,Silver/black,17.9776,40.49,0.556,,189.0,R,L,,13,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+444,939,ML Road Pedal,PD-R563,Silver/black,27.568,62.09,0.556,,168.0,R,M,,13,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+445,940,HL Road Pedal,PD-R853,Silver/black,35.9596,80.99,0.556,,149.0,R,H,,13,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+446,941,Touring Pedal,PD-T852,Silver/black,35.9596,80.99,0.556,,,T,,,13,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+447,942,"ML Mountain Frame-W - Silver, 38",FR-M63S-38,Silver,199.3757,364.09,0.4524,38,2.73,M,M,W,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+448,943,"LL Mountain Frame - Black, 40",FR-M21B-40,Black,136.785,249.79,0.4524,40,2.88,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+449,944,"LL Mountain Frame - Silver, 40",FR-M21S-40,Silver,144.5938,264.05,0.4524,40,2.88,M,L,U,12,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+450,945,Front Derailleur,FD-2342,Silver,40.6216,91.49,0.556,,88.0,,,,9,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+451,946,LL Touring Handlebars,HB-T721,,20.464,46.09,0.556,,,T,L,,4,Accessories,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+452,947,HL Touring Handlebars,HB-T928,,40.6571,91.57,0.556,,,T,H,,4,Accessories,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+453,948,Front Brakes,FB-9873,Silver,47.286,106.5,0.556,,317.0,,,,6,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+454,949,LL Crankset,CS-4759,Black,77.9176,175.49,0.556,,600.0,,L,,8,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+455,950,ML Crankset,CS-6583,Black,113.8816,256.49,0.556,,635.0,,M,,8,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+456,951,HL Crankset,CS-9183,Black,179.8156,404.99,0.556,,575.0,,H,,8,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+457,952,Chain,CH-0234,Silver,8.9866,20.24,0.556,,,,,,7,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+458,953,"Touring-2000 Blue, 60",BK-T44U-60,Blue,755.1508,1214.85,0.3784,60,27.9,T,M,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+459,954,"Touring-1000 Yellow, 46",BK-T79Y-46,Yellow,1481.9379,2384.07,0.3784,46,25.13,T,H,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+460,955,"Touring-1000 Yellow, 50",BK-T79Y-50,Yellow,1481.9379,2384.07,0.3784,50,25.42,T,H,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+461,956,"Touring-1000 Yellow, 54",BK-T79Y-54,Yellow,1481.9379,2384.07,0.3784,54,25.68,T,H,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+462,957,"Touring-1000 Yellow, 60",BK-T79Y-60,Yellow,1481.9379,2384.07,0.3784,60,25.9,T,H,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+463,958,"Touring-3000 Blue, 54",BK-T18U-54,Blue,461.4448,742.35,0.3784,54,29.68,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+464,959,"Touring-3000 Blue, 58",BK-T18U-58,Blue,461.4448,742.35,0.3784,58,29.9,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+465,960,"Touring-3000 Blue, 62",BK-T18U-62,Blue,461.4448,742.35,0.3784,62,30.0,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+466,961,"Touring-3000 Yellow, 44",BK-T18Y-44,Yellow,461.4448,742.35,0.3784,44,28.77,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+467,962,"Touring-3000 Yellow, 50",BK-T18Y-50,Yellow,461.4448,742.35,0.3784,50,29.13,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+468,963,"Touring-3000 Yellow, 54",BK-T18Y-54,Yellow,461.4448,742.35,0.3784,54,29.42,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+469,964,"Touring-3000 Yellow, 58",BK-T18Y-58,Yellow,461.4448,742.35,0.3784,58,29.79,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+470,965,"Touring-3000 Yellow, 62",BK-T18Y-62,Yellow,461.4448,742.35,0.3784,62,30.0,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+471,966,"Touring-1000 Blue, 46",BK-T79U-46,Blue,1481.9379,2384.07,0.3784,46,25.13,T,H,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+472,967,"Touring-1000 Blue, 50",BK-T79U-50,Blue,1481.9379,2384.07,0.3784,50,25.42,T,H,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+473,968,"Touring-1000 Blue, 54",BK-T79U-54,Blue,1481.9379,2384.07,0.3784,54,25.68,T,H,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+474,969,"Touring-1000 Blue, 60",BK-T79U-60,Blue,1481.9379,2384.07,0.3784,60,25.9,T,H,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+475,970,"Touring-2000 Blue, 46",BK-T44U-46,Blue,755.1508,1214.85,0.3784,46,27.13,T,M,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+476,971,"Touring-2000 Blue, 50",BK-T44U-50,Blue,755.1508,1214.85,0.3784,50,27.42,T,M,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+477,972,"Touring-2000 Blue, 54",BK-T44U-54,Blue,755.1508,1214.85,0.3784,54,27.68,T,M,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+478,973,"Road-350-W Yellow, 40",BK-R79Y-40,Yellow,1082.51,1700.99,0.3636,40,15.35,R,M,W,2,Components,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+479,974,"Road-350-W Yellow, 42",BK-R79Y-42,Yellow,1082.51,1700.99,0.3636,42,15.77,R,M,W,2,Components,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+480,975,"Road-350-W Yellow, 44",BK-R79Y-44,Yellow,1082.51,1700.99,0.3636,44,16.13,R,M,W,2,Components,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+481,976,"Road-350-W Yellow, 48",BK-R79Y-48,Yellow,1082.51,1700.99,0.3636,48,16.42,R,M,W,2,Components,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+482,977,"Road-750 Black, 58",BK-R19B-58,Black,343.6496,539.99,0.3636,58,20.79,R,L,U,2,Components,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+483,978,"Touring-3000 Blue, 44",BK-T18U-44,Blue,461.4448,742.35,0.3784,44,28.77,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+484,979,"Touring-3000 Blue, 50",BK-T18U-50,Blue,461.4448,742.35,0.3784,50,29.13,T,L,U,3,Clothing,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+485,980,"Mountain-400-W Silver, 38",BK-M38S-38,Silver,419.7784,769.49,0.4545,38,26.35,M,M,W,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+486,981,"Mountain-400-W Silver, 40",BK-M38S-40,Silver,419.7784,769.49,0.4545,40,26.77,M,M,W,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+487,982,"Mountain-400-W Silver, 42",BK-M38S-42,Silver,419.7784,769.49,0.4545,42,27.13,M,M,W,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+488,983,"Mountain-400-W Silver, 46",BK-M38S-46,Silver,419.7784,769.49,0.4545,46,27.42,M,M,W,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+489,984,"Mountain-500 Silver, 40",BK-M18S-40,Silver,308.2179,564.99,0.4545,40,27.35,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+490,985,"Mountain-500 Silver, 42",BK-M18S-42,Silver,308.2179,564.99,0.4545,42,27.77,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+491,986,"Mountain-500 Silver, 44",BK-M18S-44,Silver,308.2179,564.99,0.4545,44,28.13,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+492,987,"Mountain-500 Silver, 48",BK-M18S-48,Silver,308.2179,564.99,0.4545,48,28.42,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+493,988,"Mountain-500 Silver, 52",BK-M18S-52,Silver,308.2179,564.99,0.4545,52,28.68,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+494,989,"Mountain-500 Black, 40",BK-M18B-40,Black,294.5797,539.99,0.4545,40,27.35,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+495,990,"Mountain-500 Black, 42",BK-M18B-42,Black,294.5797,539.99,0.4545,42,27.77,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+496,991,"Mountain-500 Black, 44",BK-M18B-44,Black,294.5797,539.99,0.4545,44,28.13,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+497,992,"Mountain-500 Black, 48",BK-M18B-48,Black,294.5797,539.99,0.4545,48,28.42,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+498,993,"Mountain-500 Black, 52",BK-M18B-52,Black,294.5797,539.99,0.4545,52,28.68,M,L,U,1,Bikes,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+499,994,LL Bottom Bracket,BB-7421,,23.9716,53.99,0.556,,223.0,,L,,5,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+500,995,ML Bottom Bracket,BB-8107,,44.9506,101.24,0.556,,168.0,,M,,5,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+501,996,HL Bottom Bracket,BB-9108,,53.9416,121.49,0.556,,170.0,,H,,5,Uncategorized,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+502,997,"Road-750 Black, 44",BK-R19B-44,Black,343.6496,539.99,0.3636,44,19.77,R,L,U,2,Components,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+503,998,"Road-750 Black, 48",BK-R19B-48,Black,343.6496,539.99,0.3636,48,20.13,R,L,U,2,Components,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
+504,999,"Road-750 Black, 52",BK-R19B-52,Black,343.6496,539.99,0.3636,52,20.42,R,L,U,2,Components,2013-05-30,,,true,2026-02-22T14:55:57.645Z,,true
